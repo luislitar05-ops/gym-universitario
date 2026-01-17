@@ -1,0 +1,20 @@
+[
+  {
+    "cedula": "1314256789",
+    "cliente": "Juan Pérez",
+    "membresia": "Básica",
+    "monto": 25.0,
+    "fecha": "10/10/2024",
+    "metodo": "Efectivo",
+    "observaciones": ""
+  },
+  {
+    "cedula": "1314267890",
+    "cliente": "María Gómez",
+    "membresia": "Premium",
+    "monto": 70.0,
+    "fecha": "05/10/2024",
+    "metodo": "Tarjeta",
+    "observaciones": ""
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "clases": [
+    {
+      "tipo": "Spinning",
+      "instructor": "María Karla Gómez",
+      "fecha": "2025-12-08",
+      "hora": "06:00 - 08:00",
+      "ocupados": 8,
+      "total": 15
+    },
+    {
+      "tipo": "Yoga",
+      "instructor": "Carlos Ruiz",
+      "fecha": "2025-12-09",
+      "hora": "06:00 - 08:00",
+      "ocupados": 12,
+      "total": 20
+    },
+    {
+      "tipo": "Cross Training",
+      "instructor": "Luis Torres",
+      "fecha": "2025-12-10",
+      "hora": "07:00 - 08:30",
+      "ocupados": 10,
+      "total": 12
+    },
+    {
+      "tipo": "Zumba",
+      "instructor": "Ana Mendoza",
+      "fecha": "2025-12-11",
+      "hora": "18:00 - 19:00",
+      "ocupados": 15,
+      "total": 25
+    },
+    {
+      "tipo": "Pilates",
+      "instructor": "María Karla Gómez",
+      "fecha": "2025-12-12",
+      "hora": "09:00 - 10:00",
+      "ocupados": 8,
+      "total": 15
+    },
+    {
+      "tipo": "Boxeo",
+      "instructor": "Luis Torres",
+      "fecha": "2025-12-13",
+      "hora": "17:00 - 18:30",
+      "ocupados": 6,
+      "total": 10
+    },
+    {
+      "tipo": "Spinning",
+      "instructor": "Carlos Ruiz",
+      "fecha": "2025-12-14",
+      "hora": "08:00 - 09:00",
+      "ocupados": 14,
+      "total": 15
+    },
+    {
+      "tipo": "Yoga",
+      "instructor": "Ana Mendoza",
+      "fecha": "2025-12-08",
+      "hora": "19:00 - 20:30",
+      "ocupados": 10,
+      "total": 20
+    },
+    {
+      "tipo": "Entrenamiento Personalizado",
+      "instructor": "Luis Torres",
+      "fecha": "2025-12-09",
+      "hora": "16:00 - 17:00",
+      "ocupados": 1,
+      "total": 1
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "estado": {
+    "nombre": "Membresía Premium",
+    "activa": true,
+    "inicio": "2024-01-15",
+    "vencimiento": "2025-01-15",
+    "diasRestantes": 5,
+    "precio": "$65.00/mes"
+  },
+  "beneficios": [
+    "Acceso ilimitado a todas las áreas del gimnasio",
+    "Clases grupales sin límite",
+    "Asesoría nutricional personalizada",
+    "Descuento del 20% en productos de la tienda",
+    "Acceso prioritario a eventos especiales",
+    "Estacionamiento gratuito"
+  ],
+  "pagos": [
+    {
+      "fecha": "15/12/2024",
+      "concepto": "Mensualidad Premium",
+      "monto": "$65.00",
+      "estado": "Completado",
+      "metodo": "Tarjeta de Crédito"
+    },
+    {
+      "fecha": "15/11/2024",
+      "concepto": "Mensualidad Premium",
+      "monto": "$65.00",
+      "estado": "Completado",
+      "metodo": "Transferencia"
+    },
+    {
+      "fecha": "15/10/2024",
+      "concepto": "Mensualidad Premium",
+      "monto": "$65.00",
+      "estado": "Completado",
+      "metodo": "Tarjeta de Crédito"
+    },
+    {
+      "fecha": "15/09/2024",
+      "concepto": "Mensualidad Premium",
+      "monto": "$65.00",
+      "estado": "Pendiente",
+      "metodo": "Efectivo"
+    }
+  ],
+  "planes": [
+    {
+      "nombre": "Plan Básico",
+      "precio": "$35.00",
+      "periodo": "/mes",
+      "destacado": false,
+      "actual": false,
+      "beneficios": [
+        "Acceso al gimnasio",
+        "Uso de máquinas básicas",
+        "Vestidores y duchas"
+      ]
+    },
+    {
+      "nombre": "Plan Premium",
+      "precio": "$65.00",
+      "periodo": "/mes",
+      "destacado": true,
+      "actual": true,
+      "beneficios": [
+        "Todo lo del plan Básico",
+        "Clases grupales ilimitadas",
+        "Asesoría nutricional",
+        "Descuentos en tienda",
+        "Acceso prioritario a eventos"
+      ]
+    },
+    {
+      "nombre": "Plan Elite",
+      "precio": "$95.00",
+      "periodo": "/mes",
+      "destacado": false,
+      "actual": false,
+      "beneficios": [
+        "Todo lo del plan Premium",
+        "Entrenador personal 2 veces/semana",
+        "Acceso a zona VIP",
+        "Masajes deportivos mensuales",
+        "Nutrición personalizada avanzada"
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "concepto": "Plan Premium - Mensual",
+      "monto": "$65.00"
+    },
+    {
+      "concepto": "IVA (12%)",
+      "monto": "$7.80"
+    },
+    {
+      "concepto": "Total",
+      "monto": "$72.80"
+    }
+  ]
+}

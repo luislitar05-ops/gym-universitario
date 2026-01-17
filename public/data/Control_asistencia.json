@@ -1,0 +1,38 @@
+[
+  {
+    "id": "001",
+    "usuario": "Juan Pérez",
+    "cedula": "1314256789",
+    "fecha": "2024-11-10",
+    "entrada": "08:15",
+    "salida": "10:30",
+    "duracion": "2h 15m"
+  },
+  {
+    "id": "002",
+    "usuario": "María Gómez",
+    "cedula": "1314267890",
+    "fecha": "2024-11-10",
+    "entrada": "09:00",
+    "salida": "11:45",
+    "duracion": "2h 45m"
+  },
+  {
+    "id": "003",
+    "usuario": "Carlos Ruiz",
+    "cedula": "1314278901",
+    "fecha": "2024-11-10",
+    "entrada": "16:30",
+    "salida": "18:15",
+    "duracion": "1h 45m"
+  },
+  {
+    "id": "004",
+    "usuario": "Luis Torres",
+    "cedula": "1314289012",
+    "fecha": "2024-11-09",
+    "entrada": "07:20",
+    "salida": "09:05",
+    "duracion": "1h 45m"
+  }
+]

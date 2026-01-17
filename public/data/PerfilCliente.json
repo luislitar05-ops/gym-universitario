@@ -1,0 +1,33 @@
+{
+  "informacionPersonal": {
+    "nombres": "Juan",
+    "apellidos": "Pérez",
+    "cedula": "1314256789",
+    "fechaNacimiento": "15 de Mayo, 1990",
+    "genero": "Masculino",
+    "telefono": "0997654321",
+    "estadoCuenta": "Activa",
+    "miembroDesde": "15 de Enero, 2024",
+    "ultimaVisita": "10 de Noviembre, 2024"
+  },
+  "informacionContacto": {
+    "correo": "juanperez@mail.com",
+    "telefonoEmergencia": "0987654321",
+    "direccion": "Av. Universitaria, Manta, Ecuador"
+  },
+  "membresia": {
+    "tipo": "Premium - 3 Meses",
+    "estado": "Activa",
+    "fechaInicio": "10 de Septiembre, 2024",
+    "fechaVencimiento": "10 de Diciembre, 2024",
+    "precio": "$70.00",
+    "proximoPago": "10 de Diciembre, 2024"
+  },
+  "informacionSalud": {
+    "altura": 175,
+    "peso": 75,
+    "tipoSangre": "A+",
+    "condicionesMedicas": "Ninguna condición médica reportada",
+    "objetivos": "Ganar masa muscular y mejorar resistencia cardiovascular"
+  }
+}

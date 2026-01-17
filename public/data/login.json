@@ -1,0 +1,18 @@
+{
+  "usuarios": [
+    {
+      "cedula": "1316670239",
+      "password": "admin123",
+      "tipo": "administrador",
+      "nombre": "Administrador Principal",
+      "ruta": "../Administrador/HTML/Dashboard.html"
+    },
+    {
+      "cedula": "1316670238",
+      "password": "cliente123",
+      "tipo": "cliente",
+      "nombre": "Juan Pérez",
+      "ruta": "../Cliente/HTML/cliente_dashboard.html"
+    }
+  ]
+}

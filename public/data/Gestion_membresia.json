@@ -1,0 +1,35 @@
+{
+  "duraciones": [
+    "1 Mes",
+    "3 Meses",
+    "6 Meses",
+    "1 Año"
+  ],
+  "estados": [
+    "activa",
+    "inactiva"
+  ],
+  "membresias": [
+    {
+      "id": "01",
+      "nombre": "Básica",
+      "duracion": "1 Mes",
+      "precio": 25.00,
+      "estado": "activa"
+    },
+    {
+      "id": "02",
+      "nombre": "Premium",
+      "duracion": "3 Meses",
+      "precio": 70.00,
+      "estado": "activa"
+    },
+    {
+      "id": "03",
+      "nombre": "VIP",
+      "duracion": "1 Año",
+      "precio": 250.00,
+      "estado": "activa"
+    }
+  ]
+}

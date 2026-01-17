@@ -1,0 +1,49 @@
+{
+  "categorias": [
+    "Equipos de Ejercicio",
+    "Pesas y Mancuernas",
+    "Equipo Cardio",
+    "Accesorios",
+    "Suplementos",
+    "Productos de Limppieza",
+    "Material de Oficina"
+  ],
+  "estados": [
+    "disponible",
+    "mantenimiento",
+    "reparacion",
+    "baja"
+  ],
+  "inventario": [
+    {
+      "id": "001",
+      "nombre": "Treadmill Professional",
+      "categoria": "Equipo Cardio",
+      "cantidad": 5,
+      "minimo": 2,
+      "ubicacion": "Zona Cardio",
+      "estado": "disponible",
+      "mantenimiento": "2024-12-15"
+    },
+    {
+      "id": "002",
+      "nombre": "Mancuerna 10kg",
+      "categoria": "Pesas y Mancuernas",
+      "cantidad": 8,
+      "minimo": 4,
+      "ubicacion": "Área de Pesas",
+      "estado": "disponible",
+      "mantenimiento": ""
+    },
+    {
+      "id": "003",
+      "nombre": "Press de Banca",
+      "categoria": "Equipos de Ejercicio",
+      "cantidad": 2,
+      "minimo": 1,
+      "ubicacion": "Zona Fuerza",
+      "estado": "mantenimiento",
+      "mantenimiento": "2024-12-05"
+    }
+  ]
+}

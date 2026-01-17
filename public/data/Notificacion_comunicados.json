@@ -1,0 +1,62 @@
+[
+  {
+    "id": "001",
+    "titulo": "Recordatorio de Pago Mensual",
+    "tipo": "recordatorio",
+    "mensaje": "Recuerde realizar el pago mensual antes del día 5.",
+    "destinatarios": "Todos los Clientes",
+    "prioridad": "normal",
+    "fechaEnvio": "01/11/2024 08:00",
+    "estado": "Enviado"
+  },
+  {
+    "id": "002",
+    "titulo": "Mantenimiento Programado",
+    "tipo": "mantenimiento",
+    "mensaje": "El gimnasio estará cerrado por mantenimiento este sábado.",
+    "destinatarios": "Todos los Usuarios",
+    "prioridad": "alta",
+    "fechaEnvio": "25/10/2024 10:30",
+    "estado": "Enviado"
+  },
+  {
+    "id": "003",
+    "titulo": "Promoción Especial de Verano",
+    "tipo": "promocion",
+    "mensaje": "Aproveche la promoción especial de verano y obtenga 10% de descuento.",
+    "destinatarios": "Clientes Activos",
+    "prioridad": "normal",
+    "fechaEnvio": "15/10/2024 09:15",
+    "estado": "Enviado"
+  },
+  {
+    "id": "004",
+    "titulo": "Cambio de Horarios",
+    "tipo": "anuncio",
+    "mensaje": "Se han modificado los horarios de algunas clases.",
+    "destinatarios": "Todos los Usuarios",
+    "prioridad": "normal",
+    "fechaEnvio": "10/10/2024 14:20",
+    "estado": "Enviado"
+  },
+  {
+    "id": "005",
+    "titulo": "Recordatorio Vencimiento Membresía",
+    "tipo": "recordatorio",
+    "mensaje": "Su membresía está próxima a vencer, renueve cuanto antes.",
+    "destinatarios": "Clientes con membresía próxima a vencer",
+    "prioridad": "alta",
+    "fechaEnvio": "05/10/2024 11:45",
+    "estado": "Enviado"
+  },
+  {
+    "id": "006",
+    "titulo": "Nuevos Equipos Disponibles",
+    "tipo": "importante",
+    "mensaje": "Se han incorporado nuevos equipos de entrenamiento.",
+    "destinatarios": "Todos los Clientes",
+    "prioridad": "alta",
+    "fechaEnvio": "28/09/2024 16:30",
+    "estado": "Enviado"
+  }
+]

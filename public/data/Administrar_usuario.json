@@ -1,0 +1,42 @@
+[
+  {
+    "id": "01",
+    "tipo": "Cliente",
+    "nombres": "Juan",
+    "apellidos": "Pérez",
+    "cedula": "1314256789",
+    "telefono": "0997654321",
+    "correo": "juanperez@mail.com",
+    "membresia": "Básica"
+  },
+  {
+    "id": "02",
+    "tipo": "Entrenador",
+    "nombres": "María",
+    "apellidos": "Gómez",
+    "cedula": "1314267890",
+    "telefono": "0987654321",
+    "correo": "mariagomez@mail.com",
+    "membresia": "-"
+  },
+  {
+    "id": "03",
+    "tipo": "Cliente",
+    "nombres": "Carlos",
+    "apellidos": "Ruiz",
+    "cedula": "1314278901",
+    "telefono": "0991234567",
+    "correo": "carlosruiz@mail.com",
+    "membresia": "VIP"
+  },
+  {
+    "id": "04",
+    "tipo": "Entrenador",
+    "nombres": "Luis",
+    "apellidos": "Torres",
+    "cedula": "1314289012",
+    "telefono": "0982345678",
+    "correo": "luistorres@mail.com",
+    "membresia": "-"
+  }
+]

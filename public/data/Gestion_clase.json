@@ -1,0 +1,59 @@
+{
+  "clases": [
+    {
+      "id": "001",
+      "nombre": "Spinning Avanzado",
+      "tipo": "Spinning",
+      "instructor": "María Gómez",
+      "fecha": "15 Nov",
+      "hora": "08:00-09:00",
+      "ubicacion": "Sala de Spinning",
+      "capacidad": "10/12",
+      "estado": "activa"
+    },
+    {
+      "id": "002",
+      "nombre": "Yoga Terapéutico",
+      "tipo": "Yoga",
+      "instructor": "Carlos Ruiz",
+      "fecha": "16 Nov",
+      "hora": "10:00-11:00",
+      "ubicacion": "Sala de Yoga",
+      "capacidad": "8/15",
+      "estado": "activa"
+    },
+    {
+      "id": "003",
+      "nombre": "Cross Training",
+      "tipo": "Cross Training",
+      "instructor": "Luis Torres",
+      "fecha": "18 Nov",
+      "hora": "07:00-08:00",
+      "ubicacion": "Sala Multiusos",
+      "capacidad": "6/10",
+      "estado": "activa"
+    },
+    {
+      "id": "004",
+      "nombre": "Zumba Fitness",
+      "tipo": "Zumba",
+      "instructor": "Ana Mendoza",
+      "fecha": "14 Nov",
+      "hora": "18:00-19:00",
+      "ubicacion": "Sala Multiusos",
+      "capacidad": "18/20",
+      "estado": "completa"
+    },
+    {
+      "id": "005",
+      "nombre": "Pilates Mat",
+      "tipo": "Pilates",
+      "instructor": "Ana Mendoza",
+      "fecha": "17 Nov",
+      "hora": "09:00-10:00",
+      "ubicacion": "Sala de Yoga",
+      "capacidad": "5/8",
+      "estado": "activa"
+    }
+  ]
+}
